@@ -88,6 +88,15 @@
     #bParts { display:inline-block; }
     body.showParts #bParts { background:var(--accent); color:#1d1404; border-color:var(--accent); }
     #tour { display:none; }
+    .g { min-width:0; }
+    .g b { white-space:normal; text-align:right; }
+  }
+  @media (max-width: 360px) {
+    #gauges { column-gap:8px; padding:5px 8px 7px; }
+    .g span { font-size:9.5px; }
+    .g b { font-size:11px; }
+    .g b small, .g em { font-size:8.5px; margin-left:2px; }
+    header h1 { font-size:13.5px; }
   }
 </style>
 </head>
